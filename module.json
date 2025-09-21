@@ -1,0 +1,28 @@
+{
+  "id": "deltagreencountdowntransition",
+  "title": "Delta_Green_Countdown_Transition",
+  "version": "0.0.1",
+  "compatibility": {
+    "minimum": "13",
+    "verified": "13"
+  },
+  "description": "<p>Countdown-style cinematic scene transitions for Foundry VTT</p>",
+  "authors": [
+    {
+      "name": "Ecks",
+      "email": "ecks@tacowizardtrex.co.uk",
+      "url": "tacowizardtrex.co.uk",
+      "discord": "GeneralEcks",
+      "flags": {}
+    }
+  ],
+  },
+  "scripts": [
+    "scripts/countdown-transitions.js"
+  ],
+  "styles": [],
+  "url": "tacowizardtrex.co.uk",
+  "flags": {
+    "canUpload": true
+  }
+}
